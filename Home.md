@@ -44,7 +44,7 @@ The Image-based Travel Recommendation System is designed to analyze user-uploade
   - Address and a brief description.
   - User rating (retrieved from Google Places).
   - A "Save" button to store the recommendation in the user's profile for future viewing.
-![saksham](https://github.com/user-attachments/assets/2e7f688e-696c-4293-93e1-6b3e6754f1dc)
+
 
 
 ### *4. Storage and Retrieval of Data*
