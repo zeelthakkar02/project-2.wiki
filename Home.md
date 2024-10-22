@@ -49,9 +49,9 @@ The Image-based Travel Recommendation System is designed to analyze user-uploade
 
 ### *4. Storage and Retrieval of Data*
 - *Data Storage*: The analysis results (image labels) and travel recommendations are stored in a relational database. Each user’s data is uniquely associated with their profile, allowing for personalized history and easy retrieval in future sessions.
-- *Retrieval and Interaction*: Users can revisit their profile to view previous recommendations or images. The system provides an interface to manage (add/remove) destinations they've saved for future travel plan
-![umldiagram  MConverter eu](https://github.com/user-attachments/assets/6fbfe823-7dec-4b97-86be-99e18d59f8fe)
-ning.
+- *Retrieval and Interaction*: Users can revisit their profile to view previous recommendations or images. The system provides an interface to manage (add/remove) destinations they've saved for future travel planning.
+![uml](https://github.com/user-attachments/assets/ab4f3c43-83ec-4b17-abc9-10dc49149e21)
+
 
 ### *5. Output of the Application*
 - *Primary Output*: A curated list of travel destinations based on the content of the uploaded image.
