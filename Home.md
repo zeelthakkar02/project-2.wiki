@@ -1,3 +1,15 @@
+Done By-
+Group 7
+
+Saksham Jain- dn5003
+
+Zeel thakker- en
+
+Aryan - dc9128
+
+
+
+
 # *Project Proposal: Image-based Travel Recommendation System*
 
 ## *Purpose of the Application*
@@ -32,10 +44,14 @@ The Image-based Travel Recommendation System is designed to analyze user-uploade
   - Address and a brief description.
   - User rating (retrieved from Google Places).
   - A "Save" button to store the recommendation in the user's profile for future viewing.
+![saksham](https://github.com/user-attachments/assets/2e7f688e-696c-4293-93e1-6b3e6754f1dc)
+
 
 ### *4. Storage and Retrieval of Data*
 - *Data Storage*: The analysis results (image labels) and travel recommendations are stored in a relational database. Each user’s data is uniquely associated with their profile, allowing for personalized history and easy retrieval in future sessions.
-- *Retrieval and Interaction*: Users can revisit their profile to view previous recommendations or images. The system provides an interface to manage (add/remove) destinations they've saved for future travel planning.
+- *Retrieval and Interaction*: Users can revisit their profile to view previous recommendations or images. The system provides an interface to manage (add/remove) destinations they've saved for future travel plan
+![umldiagram  MConverter eu](https://github.com/user-attachments/assets/6fbfe823-7dec-4b97-86be-99e18d59f8fe)
+ning.
 
 ### *5. Output of the Application*
 - *Primary Output*: A curated list of travel destinations based on the content of the uploaded image.
@@ -43,6 +59,7 @@ The Image-based Travel Recommendation System is designed to analyze user-uploade
   - A "Save for Later" option to store travel suggestions.
   - A "View More Details" button to expand destination information using Google Places data.
   - A dashboard that allows users to revisit their travel recommendations and review past analysis results.
+
 
 ---
 
