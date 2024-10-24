@@ -14,6 +14,7 @@ Aryan - dc9128
 
 ## *Purpose of the Application*
 The Image-based Travel Recommendation System is designed to analyze user-uploaded images (e.g., from Facebook) using the *Google Vision API* and recommend travel destinations based on the objects, scenes, and landmarks detected in the image. The application aims to provide personalized travel suggestions, helping users discover new places aligned with their preferences and visual content.
+![mockup](https://github.com/user-attachments/assets/54e2d125-1952-4429-88a0-e91f4fff1e4f)
 
 ---
 
