@@ -53,6 +53,8 @@ The Image-based Travel Recommendation System is designed to analyze user-uploade
 ![uml](https://github.com/user-attachments/assets/ab4f3c43-83ec-4b17-abc9-10dc49149e21)
 
 
+
+
 ### *5. Output of the Application*
 - *Primary Output*: A curated list of travel destinations based on the content of the uploaded image.
 - *Additional Features*:
